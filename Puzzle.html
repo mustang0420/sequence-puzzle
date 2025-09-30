@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <link rel="stylesheet"href="./css/bootstrap_min.css">
+        <link rel="stylesheet" href="./css/index.css">
+        <script src="./js/Puzzle.js"></script>
+    </head>
+    <body onload="init()">
+        <main >            
+            <header id="header">
+                <div>
+                    <div id="score">🎰 100</div>
+                    <div id="timer">⏰ 0 s</div>
+                </div>
+                <h1>Sequence Puzzle</h1>
+                <p id="steps">🚶‍♀️ 0 steps</p>
+            </header>
+            <div id="table">
+                <div class="box" onclick="moving(event)" id="0">1</div>
+                <div class="box" onclick="moving(event)" id="1">2</div>
+                <div class="box" onclick="moving(event)" id="2">3</div>
+                <div class="box" onclick="moving(event)" id="3">4</div>
+                <div class="box" onclick="moving(event)" id="4">5</div>
+                <div class="box" onclick="moving(event)" id="5">6</div>
+                <div class="box" onclick="moving(event)" id="6">7</div>
+                <div class="box" onclick="moving(event)" id="7">8</div>
+                <div class="box" onclick="moving(event)" id="8"> </div>
+            </div>
+            <footer>
+                <button type="button" class="btn btn-success" onclick="restart()">
+                    🚩 Restart
+                </button>
+                <button type="button" class="btn btn-success" onclick="hint()">
+                    ❓ hint
+                </button>
+            </footer>
+        </main>
+    </body>
+</html>
